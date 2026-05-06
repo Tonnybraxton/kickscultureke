@@ -218,7 +218,6 @@ body {
 
 /* -- MEGA MENU -- */
 .kck-mega-menu {
-  display: flex !important;
   flex-direction: row;
   background: var(--bg-elevated) !important;
   border: 1px solid var(--border);
@@ -227,6 +226,10 @@ body {
   gap: 24px;
   min-width: 700px;
   box-shadow: var(--shadow);
+}
+.nav-item.dropdown:hover > .kck-mega-menu,
+.nav-item.dropdown.show > .kck-mega-menu {
+  display: flex !important;
 }
 .mega-col { display: flex; flex-direction: column; min-width: 140px; }
 .mega-heading {

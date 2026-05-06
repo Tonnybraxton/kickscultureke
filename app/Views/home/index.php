@@ -16,7 +16,7 @@
   <h2 class="section-heading">TRENDING NOW</h2>
   <div class="featured-grid">
     <?php
-    $featured = $featured ?? [
+    $featured = !empty($featured) ? $featured : [
       ['id' => 1, 'name' => 'Air Jordan 4 Retro "Military Black"', 'brand' => 'Air Jordan', 'price_kes' => 24500, 'price_usd' => 189, 'image' => '', 'slug' => 'air-jordan-4-military-black', 'verified' => 1, 'discount' => 0, 'sizes_available' => '8,8.5,9,9.5,10,10.5,11,12'],
       ['id' => 2, 'name' => 'Nike Dunk Low "Panda"', 'brand' => 'Nike', 'price_kes' => 14500, 'price_usd' => 112, 'image' => '', 'slug' => 'nike-dunk-low-panda', 'verified' => 1, 'discount' => 10, 'sizes_available' => '7,8,9,10,11'],
       ['id' => 3, 'name' => 'Adidas Yeezy Boost 350 V2 "Zebra"', 'brand' => 'Adidas', 'price_kes' => 28000, 'price_usd' => 216, 'image' => '', 'slug' => 'yeezy-350-v2-zebra', 'verified' => 1, 'discount' => 0, 'sizes_available' => '8,9,10,11,12'],
