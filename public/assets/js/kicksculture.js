@@ -52,7 +52,7 @@
       const notif = document.createElement('div');
       notif.className = 'cart-notification';
       notif.innerHTML = '<i class="fa fa-check-circle"></i> ' + msg;
-      notif.style.cssText = 'position:fixed;top:80px;right:20px;background:#00ff87;color:#000;padding:12px 20px;border-radius:4px;font-family:var(--font-body);font-size:13px;font-weight:600;z-index:10000;animation:slideIn 0.3s ease;box-shadow:0 4px 20px rgba(0,255,135,0.3);';
+      notif.style.cssText = 'position:fixed;top:80px;right:20px;background:#333;color:#fff;padding:12px 20px;border-radius:4px;font-family:var(--font-body);font-size:13px;font-weight:600;z-index:10000;animation:slideIn 0.3s ease;box-shadow:0 4px 16px rgba(0,0,0,0.15);';
       document.body.appendChild(notif);
       setTimeout(() => {
         notif.style.opacity = '0';

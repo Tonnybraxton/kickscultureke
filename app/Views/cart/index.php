@@ -22,7 +22,7 @@
     </div>
     <div class="cart-summary-row">
       <span>Delivery</span>
-      <span style="color:var(--accent-green);font-size:12px;">Calculated at checkout</span>
+      <span style="color:var(--accent-teal);font-size:12px;">Calculated at checkout</span>
     </div>
     <div class="cart-summary-row total">
       <span>TOTAL</span>

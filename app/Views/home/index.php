@@ -1,14 +1,14 @@
 <?= $this->extend('layouts/main') ?>
 <?= $this->section('content') ?>
 
-<!-- Hero Section -->
-<section class="kck-hero">
-  <h1 class="hero-title">KENYA'S <span class="accent">#1</span> SNEAKER<br/>MARKETPLACE</h1>
-  <p class="hero-subtitle">Buy & sell authentic kicks. M-Pesa accepted. Delivery countrywide.</p>
-  <div class="hero-cta">
-    <a href="<?= base_url('shop') ?>" class="kck-btn-primary" style="text-decoration:none;font-size:18px;padding:14px 36px;">SHOP NOW</a>
-    <a href="<?= base_url('sell') ?>" class="kck-btn-secondary" style="text-decoration:none;font-size:18px;padding:14px 36px;">SELL YOUR KICKS</a>
-  </div>
+<!-- Hero Search Section (Kixify style) -->
+<section style="padding:32px 24px;text-align:center;">
+  <form class="kck-search-form" action="<?= base_url('search') ?>" method="GET" style="max-width:600px;margin:0 auto;">
+    <div class="search-wrap" style="border-radius:4px;">
+      <input type="text" name="q" placeholder="I'm looking for..." class="kck-search-input" style="font-size:15px;padding:14px 18px;" autocomplete="off" />
+      <button type="submit" class="search-btn" style="padding:0 20px;font-size:18px;"><i class="fa fa-search"></i></button>
+    </div>
+  </form>
 </section>
 
 <!-- Featured Products -->
@@ -90,7 +90,7 @@
     ?>
     <a href="<?= base_url('category/' . $cat['slug']) ?>" style="flex-shrink:0;background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius-lg);padding:20px 28px;text-align:center;text-decoration:none;transition:all 0.2s ease;min-width:140px;">
       <div style="font-family:var(--font-display);font-size:16px;color:var(--text-primary);letter-spacing:1px;"><?= $cat['name'] ?></div>
-      <div style="font-family:var(--font-mono);font-size:11px;color:var(--accent-green);margin-top:4px;"><?= $cat['count'] ?> pairs</div>
+      <div style="font-size:12px;color:var(--text-muted);margin-top:4px;"><?= $cat['count'] ?> pairs</div>
     </a>
     <?php endforeach; ?>
   </div>
@@ -110,7 +110,7 @@
     foreach ($features as $f):
     ?>
     <div style="text-align:center;padding:24px;">
-      <i class="fa <?= $f['icon'] ?>" style="font-size:32px;color:var(--accent-green);margin-bottom:16px;"></i>
+      <i class="fa <?= $f['icon'] ?>" style="font-size:32px;color:var(--accent-teal);margin-bottom:16px;"></i>
       <h3 style="font-family:var(--font-display);font-size:16px;margin-bottom:8px;"><?= $f['title'] ?></h3>
       <p style="font-size:12px;color:var(--text-muted);line-height:1.6;"><?= $f['desc'] ?></p>
     </div>
@@ -135,7 +135,7 @@
     ?>
     <div style="background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius-lg);padding:20px;display:flex;justify-content:space-between;align-items:center;">
       <div>
-        <div style="font-size:10px;color:var(--accent-green);font-weight:700;letter-spacing:0.1em;"><?= $d['brand'] ?></div>
+        <div style="font-size:11px;color:var(--accent-teal);font-weight:700;letter-spacing:0.1em;"><?= $d['brand'] ?></div>
         <div style="font-family:var(--font-display);font-size:16px;margin:4px 0;"><?= $d['name'] ?></div>
         <div style="font-family:var(--font-mono);font-size:12px;color:var(--text-muted);"><?= $d['date'] ?> &middot; KSh <?= number_format($d['price']) ?></div>
       </div>

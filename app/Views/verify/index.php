@@ -32,7 +32,7 @@
   <div style="text-align:center;margin:40px 0;">
     <div style="background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius-lg);padding:32px;max-width:400px;margin:0 auto;">
       <h3 style="font-family:var(--font-display);font-size:20px;margin-bottom:8px;">VERIFICATION FEE</h3>
-      <div style="font-family:var(--font-mono);font-size:36px;color:var(--accent-green);margin-bottom:8px;">KSh 500</div>
+      <div style="font-family:var(--font-mono);font-size:36px;color:var(--accent-teal);margin-bottom:8px;">KSh 500</div>
       <p style="font-size:12px;color:var(--text-muted);margin-bottom:20px;">per pair &middot; Results within 24-48 hours</p>
       <button class="kck-btn-primary w-100" onclick="startVerification()">SUBMIT FOR VERIFICATION</button>
     </div>
@@ -53,7 +53,7 @@
       foreach ($checks as $check):
       ?>
       <div style="background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius-lg);padding:20px;text-align:center;">
-        <i class="fa <?= $check['icon'] ?>" style="font-size:24px;color:var(--accent-green);margin-bottom:12px;"></i>
+        <i class="fa <?= $check['icon'] ?>" style="font-size:24px;color:var(--accent-teal);margin-bottom:12px;"></i>
         <div style="font-family:var(--font-display);font-size:14px;margin-bottom:6px;"><?= $check['title'] ?></div>
         <div style="font-size:11px;color:var(--text-muted);line-height:1.5;"><?= $check['desc'] ?></div>
       </div>

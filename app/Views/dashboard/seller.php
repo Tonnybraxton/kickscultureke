@@ -79,7 +79,7 @@
           <?php if (!empty($orders)): ?>
           <?php foreach ($orders as $order): ?>
           <tr style="border-bottom:1px solid var(--border);">
-            <td style="padding:12px 16px;font-family:var(--font-mono);color:var(--accent-green);"><?= esc($order['order_ref']) ?></td>
+            <td style="padding:12px 16px;font-family:var(--font-mono);color:var(--accent-teal);"><?= esc($order['order_ref']) ?></td>
             <td style="padding:12px 16px;color:var(--text-primary);"><?= esc($order['product_name'] ?? 'Sneaker') ?></td>
             <td style="padding:12px 16px;color:var(--text-muted);"><?= esc($order['buyer_name'] ?? 'Buyer') ?></td>
             <td style="padding:12px 16px;font-family:var(--font-mono);">KSh <?= number_format($order['total_kes'] ?? 0) ?></td>
@@ -87,11 +87,11 @@
               <span style="font-size:10px;padding:3px 8px;border-radius:2px;font-weight:700;
                 <?php
                 $statusColors = [
-                  'pending_payment' => 'background:var(--accent-gold);color:#000;',
-                  'paid' => 'background:var(--accent-green);color:#000;',
-                  'processing' => 'background:#00d4ff;color:#000;',
+                  'pending_payment' => 'background:var(--accent-gold);color:#fff;',
+                  'paid' => 'background:var(--accent-teal);color:#fff;',
+                  'processing' => 'background:#2196f3;color:#fff;',
                   'shipped' => 'background:#9b59b6;color:#fff;',
-                  'delivered' => 'background:var(--accent-green);color:#000;',
+                  'delivered' => 'background:var(--accent-teal);color:#fff;',
                   'disputed' => 'background:var(--accent-red);color:#fff;',
                 ];
                 echo $statusColors[$order['status'] ?? 'pending_payment'] ?? 'background:var(--bg-elevated);color:var(--text-muted);';

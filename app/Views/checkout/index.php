@@ -109,7 +109,7 @@
           <span id="checkoutTotal">KSh 0</span>
         </div>
       </div>
-      <div style="margin-top:16px;padding:12px;background:rgba(0,255,135,0.05);border:1px solid var(--accent-green);border-radius:var(--radius);font-size:11px;color:var(--accent-green);">
+      <div style="margin-top:16px;padding:12px;background:rgba(74,181,163,0.08);border:1px solid var(--accent-teal);border-radius:var(--radius);font-size:11px;color:var(--accent-teal);">
         <i class="fa fa-shield-check"></i> Buyer Protection: Money held in escrow until you confirm receipt. 48h dispute window.
       </div>
     </div>
@@ -138,7 +138,7 @@ function renderCheckout() {
         '<div style="font-size:12px;font-weight:600;color:var(--text-primary);">' + item.name + '</div>' +
         '<div style="font-size:11px;color:var(--text-muted);">Size: US ' + item.size + ' x ' + item.qty + '</div>' +
       '</div>' +
-      '<div style="font-family:var(--font-mono);font-size:13px;color:var(--accent-green);">KSh ' + itemTotal.toLocaleString() + '</div>' +
+      '<div style="font-family:var(--font-mono);font-size:13px;color:var(--accent-teal);">KSh ' + itemTotal.toLocaleString() + '</div>' +
     '</div>';
   });
 

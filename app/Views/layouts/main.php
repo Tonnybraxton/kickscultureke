@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -9,7 +9,7 @@
 
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
   <link rel="stylesheet" href="<?= base_url('assets/css/kicksculture.css') ?>" />
@@ -18,27 +18,7 @@
 
 <!-- ANNOUNCEMENT BAR -->
 <div class="announcement-bar">
-  <div class="announcement-track">
-    <span>🛵 FREE Delivery within Nairobi CBD</span>
-    <span class="sep">|</span>
-    <span>🇰🇪 Countrywide Delivery via G4S & Wells Fargo Courier</span>
-    <span class="sep">|</span>
-    <span>📱 Pay with M-Pesa · Card · Bank Transfer</span>
-    <span class="sep">|</span>
-    <span>✅ 100% Authenticity Guaranteed — Every pair verified</span>
-    <span class="sep">|</span>
-    <span>🔥 New Drops Every Friday — Check the Drop Calendar</span>
-    <span class="sep">|</span>
-    <span>🛵 FREE Delivery within Nairobi CBD</span>
-    <span class="sep">|</span>
-    <span>🇰🇪 Countrywide Delivery via G4S & Wells Fargo Courier</span>
-    <span class="sep">|</span>
-    <span>📱 Pay with M-Pesa · Card · Bank Transfer</span>
-    <span class="sep">|</span>
-    <span>✅ 100% Authenticity Guaranteed — Every pair verified</span>
-    <span class="sep">|</span>
-    <span>🔥 New Drops Every Friday — Check the Drop Calendar</span>
-  </div>
+  <span>FREE Shipping on all orders within Kenya.</span>
 </div>
 
 <!-- NAVBAR -->
@@ -126,7 +106,7 @@
       <!-- Search Bar -->
       <form class="kck-search-form me-3" action="<?= base_url('search') ?>" method="GET">
         <div class="search-wrap">
-          <input type="text" name="q" placeholder="Search kicks... e.g. Jordan 4, Yeezy, AM 1" class="kck-search-input" autocomplete="off" />
+          <input type="text" name="q" placeholder="I'm looking for..." class="kck-search-input" autocomplete="off" />
           <button type="submit" class="search-btn"><i class="fa fa-search"></i></button>
         </div>
       </form>
@@ -158,7 +138,7 @@
 <div class="offcanvas offcanvas-end kck-offcanvas" tabindex="-1" id="mobileMenu">
   <div class="offcanvas-header">
     <span class="kck-logo">KICKS<span class="logo-accent">CULTURE</span><span class="logo-ke">KE</span></span>
-    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"></button>
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
   </div>
   <div class="offcanvas-body">
     <ul class="list-unstyled mobile-nav-links">

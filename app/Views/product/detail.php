@@ -65,10 +65,10 @@
         <table style="width:100%;font-size:11px;color:var(--text-muted);border-collapse:collapse;">
           <thead>
             <tr style="border-bottom:1px solid var(--border);">
-              <th style="padding:6px;text-align:left;color:var(--accent-green);">US</th>
-              <th style="padding:6px;text-align:left;color:var(--accent-green);">UK</th>
-              <th style="padding:6px;text-align:left;color:var(--accent-green);">EU</th>
-              <th style="padding:6px;text-align:left;color:var(--accent-green);">CM</th>
+              <th style="padding:6px;text-align:left;color:var(--accent-teal);">US</th>
+              <th style="padding:6px;text-align:left;color:var(--accent-teal);">UK</th>
+              <th style="padding:6px;text-align:left;color:var(--accent-teal);">EU</th>
+              <th style="padding:6px;text-align:left;color:var(--accent-teal);">CM</th>
             </tr>
           </thead>
           <tbody>

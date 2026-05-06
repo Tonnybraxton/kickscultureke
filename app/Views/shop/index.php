@@ -93,7 +93,7 @@
         <input type="number" id="priceMin" placeholder="Min" class="footer-input" style="width:50%" min="0">
         <input type="number" id="priceMax" placeholder="Max" class="footer-input" style="width:50%" max="500000">
       </div>
-      <input type="range" id="priceSlider" min="0" max="150000" step="500" value="150000" class="w-100" style="accent-color:var(--accent-green)">
+      <input type="range" id="priceSlider" min="0" max="150000" step="500" value="150000" class="w-100" style="accent-color:var(--accent-teal)">
     </div>
 
     <!-- Condition -->

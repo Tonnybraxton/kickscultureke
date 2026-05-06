@@ -49,7 +49,7 @@
           ?>
           <span class="hype-badge <?= $hype['class'] ?>"><?= strtoupper($drop['hype_level'] ?? 'HOT') ?></span>
           <?php if (!empty($drop['raffle_eligible'])): ?>
-          <span class="hype-badge" style="background:var(--accent-gold);color:#000;">RAFFLE</span>
+          <span class="hype-badge" style="background:var(--accent-gold);color:#fff;">RAFFLE</span>
           <?php endif; ?>
         </div>
         <div class="drop-countdown" data-release="<?= $drop['release_date'] ?>">
@@ -98,7 +98,7 @@
         <div class="d-flex align-items-center gap-2 mb-2">
           <span class="hype-badge <?= $hypeMap[$drop['hype_level']] ?>"><?= strtoupper($drop['hype_level']) ?></span>
           <?php if ($drop['raffle_eligible']): ?>
-          <span class="hype-badge" style="background:var(--accent-gold);color:#000;">RAFFLE</span>
+          <span class="hype-badge" style="background:var(--accent-gold);color:#fff;">RAFFLE</span>
           <?php endif; ?>
         </div>
         <div class="drop-countdown" data-release="<?= $drop['release_date'] ?>">Loading countdown...</div>
@@ -123,7 +123,7 @@ function updateCountdowns() {
     var now = Date.now();
     var diff = release - now;
     if (diff <= 0) {
-      el.innerHTML = '<span style="color:var(--accent-green);font-weight:700;">LIVE NOW</span>';
+      el.innerHTML = '<span style="color:var(--accent-teal);font-weight:700;">LIVE NOW</span>';
       return;
     }
     var days = Math.floor(diff / 86400000);
