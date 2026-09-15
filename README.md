@@ -1,6 +1,10 @@
-# KicksCultureKE - Kenya's Premier Sneaker Marketplace
+# KicksCultureKE
 
 A full-stack sneaker marketplace built with CodeIgniter 4, designed specifically for the Kenyan market. Clones and adapts the Kixify.com UI/UX with Kenya-specific features including M-Pesa payments, county-based delivery, Kiswahili support, and local brand integration.
+
+## Project status
+
+This is a development marketplace with sample data and external-service integrations that require configuration. Live payments, SMS delivery, payouts, escrow, and fulfilment are not verified by the presence of their interface or integration code. The Sole Score assistant uses keyword matching and predefined replies; it does not call an AI model or fetch live prices.
 
 ## Features
 
@@ -38,9 +42,9 @@ A full-stack sneaker marketplace built with CodeIgniter 4, designed specifically
 - **Raffle System** — KSh 100 entry fee, automated drawing
 - **SMS/WhatsApp Notifications** — 24h pre-drop reminders
 
-### Sole Score AI Chatbot
+### Sole Score Shopping Assistant
 - **Bilingual Support** — English & Kiswahili responses
-- **Price Queries** — Real-time sneaker pricing in KES
+- **Price Queries** — Keyword-based replies with example prices in KES
 - **Authentication Help** — Legit check guidance
 - **Delivery Info** — County-specific delivery details
 
@@ -116,7 +120,7 @@ kickscultureke/
 │   │   ├── DropController.php     # Drop calendar
 │   │   ├── RaffleController.php   # Raffle system
 │   │   ├── VerifyController.php   # Authentication service
-│   │   └── Api/SolescoreController.php  # AI chatbot API
+│   │   └── Api/SolescoreController.php  # Keyword-based shopping assistant API
 │   ├── Models/
 │   │   ├── UserModel.php
 │   │   ├── ProductModel.php
@@ -160,6 +164,14 @@ kickscultureke/
 - **Body Font**: Barlow (paragraphs, descriptions)
 - **Price Font**: Space Mono (all monetary values)
 
+## Development checks
+
+The Composer manifest defines `composer test` for PHPUnit. Review [tests/README.md](tests/README.md) for the bundled test setup. Hosted deployment and third-party integrations require separate verification.
+
+## Contributing
+
+Include reproduction steps, PHP/database versions, and the checks you ran. Use test-mode provider credentials when developing payment or messaging integrations.
+
 ## License
 
-MIT License
+See [LICENSE](LICENSE).
